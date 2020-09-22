@@ -5,8 +5,8 @@
 @prefix odrl: <http://www.w3.org/ns/odrl/2/> .
 @prefix ocp: <https://ai.wu.ac.at/policies/ocp/odrl-compliance-profile/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
-@prefix xsd: <hhttp://www.w3.org/2001/XMLSchema#> .
-@prefix test:<???>
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix test:<https://ai.wu.ac.at/policies/gdprcp/test/>
 ```
 
 ## Permissions
