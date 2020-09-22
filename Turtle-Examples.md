@@ -1,12 +1,14 @@
 # Set of Examples to Test
 
+## Namespaces
+
 ```ttl
 @prefix gdprcp: <https://ai.wu.ac.at/policies/gdprcp/odrl-gdpr-compliance-profile/> .
 @prefix odrl: <http://www.w3.org/ns/odrl/2/> .
 @prefix ocp: <https://ai.wu.ac.at/policies/ocp/odrl-compliance-profile/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
-@prefix test:<https://ai.wu.ac.at/policies/gdprcp/test/>
+@prefix test: <https://ai.wu.ac.at/policies/gdprcp/test/> .
 ```
 
 ## Permissions
